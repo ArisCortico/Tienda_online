@@ -1,0 +1,11 @@
+{
+  "/api/users/route": "app/api/users/route.js",
+  "/api/reviews/route": "app/api/reviews/route.js",
+  "/api/orders/route": "app/api/orders/route.js",
+  "/api/products/route": "app/api/products/route.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/tienda/page": "app/tienda/page.js",
+  "/producto/[id]/page": "app/producto/[id]/page.js",
+  "/carrito/page": "app/carrito/page.js",
+  "/checkout/page": "app/checkout/page.js"
+}
